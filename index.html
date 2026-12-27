@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medxera — The Close Readiness Platform</title>
+<meta name="claude:search" content="A marketing website for Medxera, a fictional finance close-readiness platform. Visitors scroll through a hero with a dashboard mock-up, animated feature sections, testimonials, pricing, FAQ and a demo request form. Soft sunrise gradients, serif headlines, indigo and peach palette, SaaS landing page.">
+<meta name="description" content="Medxera handles reconciliations, vendor bills and spend monitoring continuously, so your books are always close-ready.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..600,0..100&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -27 108 108'%3E%3Cdefs%3E%3ClinearGradient id='g' gradientUnits='userSpaceOnUse' x1='2' y1='44' x2='98' y2='10'%3E%3Cstop offset='0' stop-color='#6e62e8'/%3E%3Cstop offset='.3' stop-color='#9a8cfb'/%3E%3Cstop offset='.58' stop-color='#d99ad6'/%3E%3Cstop offset='.8' stop-color='#f7a7ae'/%3E%3Cstop offset='1' stop-color='#ffc79a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M12 41 31 12 50 41 69.5 12 88 41' fill='none' stroke='url(#g)' stroke-width='23' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="ldr" id="ldr" aria-hidden="true">
+  <span class="ldr__g ldr__g1"></span><span class="ldr__g ldr__g2"></span>
+  <div class="ldr__in">
+    <div class="ldr__mark"><span class="ldr__ring"></span><svg><use href="#logo-mark"/></svg></div>
+    <div class="ldr__word"><span>M</span><span>E</span><span>D</span><span>X</span><span>E</span><span>R</span><span>A</span></div>
+    <div class="ldr__bar"><i id="ldrBar"></i></div>
+    <div class="ldr__pct"><b id="ldrPct">0</b>%</div>
+  </div>
+</div>
+<script>
+(function(){
+  var d=document.documentElement,el=document.getElementById('ldr'),bar=document.getElementById('ldrBar'),pct=document.getElementById('ldrPct');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.remove();return;}
+  d.classList.add('is-loading');
+  var p=0,loaded=false,t0=performance.now(),MIN=1600;
+  addEventListener('load',function(){loaded=true;});
+  setTimeout(function(){loaded=true;},5000);
+  (function tick(){
+    var el2=performance.now()-t0,target=loaded&&el2>MIN?100:Math.min(92,el2/MIN*92);
+    p+=(target-p)*.12; if(target===100&&p>99.4)p=100;
+    bar.style.transform='scaleX('+(p/100)+')'; pct.textContent=Math.round(p);
+    if(p<100){requestAnimationFrame(tick);return;}
+    el.classList.add('done'); d.classList.remove('is-loading'); d.classList.add('is-loaded');
+    setTimeout(function(){el.remove();},1300);
+  })();
+})();
+</script>
+
+<!-- ============ SVG SPRITES ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="mG" gradientUnits="userSpaceOnUse" x1="2" y1="44" x2="98" y2="10">
+      <stop offset="0" stop-color="#6e62e8"/><stop offset=".3" stop-color="#9a8cfb"/><stop offset=".58" stop-color="#d99ad6"/><stop offset=".8" stop-color="#f7a7ae"/><stop offset="1" stop-color="#ffc79a"/>
+    </linearGradient>
+    <symbol id="logo-mark" viewBox="0 0 100 53">
+      <path d="M12 41 31 12 50 41 69.5 12 88 41" fill="none" stroke="url(#mG)" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cursor" viewBox="0 0 24 24"><path d="M5 3l14 7-6 2-2 6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.5 10.5l4 3.5" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 13V9M10 2.5h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9l9-5 9 5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z M14 3v5h5 M10 13h6 M10 17h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h5v16h-5M10 8l-4 4 4 4M6 12h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M20 20l-4.5-4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2zM4 20a2 2 0 0 0 2 2h13v-4M8 7h7M8 10.5h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="logo" aria-label="Medxera home">
+      <svg class="logo__mark"><use href="#logo-mark"/></svg>
+      <span class="logo__word">MEDXERA</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <div class="nav__item" data-menu>
+        <button class="nav__btn">Platform <svg><use href="#i-chev"/></svg></button>
+        <div class="mega">
+          <div class="mega__grid">
+            <a href="#functions" class="mega__link"><span class="mega__ic"><svg><use href="#i-bank"/></svg></span><span><b>Bank Reconciliation</b><small>Every transaction matched, daily.</small></span></a>
+            <a href="#functions" class="mega__link"><span class="mega__ic"><svg><use href="#i-doc"/></svg></span><span><b>Vendor Bills</b><small>Capture, code, approve and pay.</small></span></a>
+            <a href="#functions" class="mega__link"><span class="mega__ic"><svg><use href="#i-pulse"/></svg></span><span><b>Spend Monitoring</b><small>Catch anomalies before month-end.</small></span></a>
+            <a href="#flow" class="mega__link"><span class="mega__ic"><svg><use href="#i-list"/></svg></span><span><b>Close Checklist</b><small>A living close, always in progress.</small></span></a>
+            <a href="#integrations" class="mega__link"><span class="mega__ic"><svg><use href="#i-plug"/></svg></span><span><b>Integrations</b><small>1,200+ banks, cards and ledgers.</small></span></a>
+          </div>
+          <a href="#demo" class="mega__feature" data-open-demo>
+            <span class="eyebrow">New</span>
+            <b>Medxera Forecast</b>
+            <small>13-week cash forecasting, built on reconciled data.</small>
+            <span class="mega__more">Learn more <svg><use href="#i-arrow"/></svg></span>
+          </a>
+        </div>
+      </div>
+      <div class="nav__item" data-menu>
+        <button class="nav__btn">Resources <svg><use href="#i-chev"/></svg></button>
+        <div class="mega mega--sm">
+          <div class="mega__grid mega__grid--1">
+            <a href="#resources" class="mega__link"><span class="mega__ic"><svg><use href="#i-book"/></svg></span><span><b>Guides</b><small>Playbooks for faster closes.</small></span></a>
+            <a href="#stories" class="mega__link"><span class="mega__ic"><svg><use href="#i-people"/></svg></span><span><b>Customer Stories</b><small>How teams close in days.</small></span></a>
+            <a href="#resources" class="mega__link"><span class="mega__ic"><svg><use href="#i-chart"/></svg></span><span><b>Field Notes</b><small>Our engineering & accounting blog.</small></span></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item" data-menu>
+        <button class="nav__btn">Company <svg><use href="#i-chev"/></svg></button>
+        <div class="mega mega--sm">
+          <div class="mega__grid mega__grid--1">
+            <a href="#how" class="mega__link"><span class="mega__ic"><svg><use href="#i-home"/></svg></span><span><b>About</b><small>Why we started Medxera.</small></span></a>
+            <a href="#faq" class="mega__link"><span class="mega__ic"><svg><use href="#i-bell"/></svg></span><span><b>Careers</b><small>We're hiring accountants & engineers.</small></span></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item" data-menu>
+        <button class="nav__btn">Who We Serve <svg><use href="#i-chev"/></svg></button>
+        <div class="mega mega--sm">
+          <div class="mega__grid mega__grid--1">
+            <a href="#stories" class="mega__link"><span class="mega__ic"><svg><use href="#i-globe"/></svg></span><span><b>E-commerce</b><small>High-volume payouts, matched.</small></span></a>
+            <a href="#stories" class="mega__link"><span class="mega__ic"><svg><use href="#i-chart"/></svg></span><span><b>SaaS</b><small>Revenue rec without spreadsheets.</small></span></a>
+            <a href="#stories" class="mega__link"><span class="mega__ic"><svg><use href="#i-home"/></svg></span><span><b>Hospitality</b><small>Multi-location books, one close.</small></span></a>
+            <a href="#stories" class="mega__link"><span class="mega__ic"><svg><use href="#i-people"/></svg></span><span><b>Nonprofits</b><small>Grant-ready, audit-ready.</small></span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="nav__cta">
+      <a href="#cta" class="nav__login">Log in</a>
+      <a href="#demo" class="btn btn--dark btn--sm" data-open-demo>See a demo</a>
+    </div>
+    <button class="burger" aria-label="Open menu" id="burger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div class="mnav" id="mnav">
+  <div class="mnav__inner">
+    <details><summary>Platform</summary><a href="#functions">Bank Reconciliation</a><a href="#functions">Vendor Bills</a><a href="#functions">Spend Monitoring</a><a href="#flow">Close Checklist</a><a href="#integrations">Integrations</a></details>
+    <details><summary>Resources</summary><a href="#resources">Guides</a><a href="#stories">Customer Stories</a><a href="#resources">Field Notes</a></details>
+    <details><summary>Company</summary><a href="#how">About</a><a href="#faq">Careers</a></details>
+    <details><summary>Who We Serve</summary><a href="#stories">E-commerce</a><a href="#stories">SaaS</a><a href="#stories">Hospitality</a><a href="#stories">Nonprofits</a></details>
+    <a href="#demo" class="btn btn--dark" data-open-demo>See a demo</a>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__copy">
+    <p class="eyebrow hero__eyebrow" data-load="1">The first ever close readiness platform</p>
+    <h1 class="display hero__title" data-load="2">Make growth your <br>full-time job.</h1>
+    <p class="hero__lede" data-load="3">Medxera handles reconciliations, vendor bills and spend monitoring continuously, so your books are always ready to close — and your team has the capacity to plan what's next.</p>
+    <div data-load="4"><a href="#demo" class="btn btn--dark btn--lg" data-open-demo>See a demo</a></div>
+  </div>
+
+  <div class="hero__stage">
+    <div class="hero__glow"></div>
+    <div class="hero__frame" id="heroFrame">
+      <div class="app">
+        <aside class="app__side">
+          <div class="app__brand"><svg class="logo__mark"><use href="#logo-mark"/></svg><span>MEDXERA</span></div>
+          <ul class="app__nav">
+            <li><svg><use href="#i-home"/></svg>Overview</li>
+            <li class="on"><svg><use href="#i-bank"/></svg>Transactions</li>
+            <li><svg><use href="#i-doc"/></svg>Bills</li>
+            <li><svg><use href="#i-pulse"/></svg>Spend</li>
+            <li><svg><use href="#i-list"/></svg>Close</li>
+            <li><svg><use href="#i-plug"/></svg>Integrations</li>
+          </ul>
+          <ul class="app__nav app__nav--bot">
+            <li><svg><use href="#i-gear"/></svg>Settings</li>
+            <li><svg><use href="#i-out"/></svg>Log out</li>
+          </ul>
+        </aside>
+        <div class="app__main">
+          <div class="app__head">
+            <h3>All Transactions</h3>
+            <span class="pill-dark"><svg><use href="#i-plus"/></svg>Add rule</span>
+          </div>
+          <div class="app__filters">
+            <span class="chip">Status: Needs review +2</span>
+            <span class="chip">Account</span>
+            <span class="chip">Category</span>
+            <span class="app__search"><svg><use href="#i-search"/></svg>Search vendor, memo or amount</span>
+          </div>
+          <table class="tbl">
+            <thead><tr><th>Date</th><th>Description</th><th>Account</th><th>Category</th><th class="r">Amount</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Dec 22</td><td><b>Northwind Coffee Roasters</b></td><td>Operating ·4021</td><td>COGS</td><td class="r">−$1,284.50</td><td><span class="st st--ok">Matched</span></td></tr>
+              <tr><td>Dec 22</td><td><b>Card sales payout</b></td><td>Operating ·4021</td><td>Revenue</td><td class="r pos">+$18,920.00</td><td><span class="st st--ok">Matched</span></td></tr>
+              <tr><td>Dec 21</td><td><b>Cloudway Hosting</b></td><td>Corp card ·1002</td><td>Software</td><td class="r">−$612.00</td><td><span class="st st--ok">Matched</span></td></tr>
+              <tr><td>Dec 21</td><td><b>Pacific Freight Co.</b></td><td>Operating ·4021</td><td>Shipping</td><td class="r">−$2,140.75</td><td><span class="st st--warn">Review</span></td></tr>
+              <tr><td>Dec 20</td><td><b>Payroll — Dec run 2</b></td><td>Payroll ·7710</td><td>Payroll</td><td class="r">−$46,310.22</td><td><span class="st st--ok">Matched</span></td></tr>
+              <tr><td>Dec 20</td><td><b>Brightdesk Coworking</b></td><td>Corp card ·1002</td><td>Rent</td><td class="r">−$3,600.00</td><td><span class="st st--ok">Matched</span></td></tr>
+              <tr><td>Dec 19</td><td><b>Refund — Order 48213</b></td><td>Operating ·4021</td><td>Revenue</td><td class="r">−$89.00</td><td><span class="st st--sync">Synced</span></td></tr>
+              <tr><td>Dec 18</td><td><b>Haldane Inc. — ACH</b></td><td>Operating ·4021</td><td>A/R</td><td class="r pos">+$12,500.00</td><td><span class="st st--ok">Matched</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- floating cards -->
+    <div class="float float--a" data-par="-0.06">
+      <span class="float__k">Matched today</span>
+      <span class="float__v"><i>$</i><span data-count="4280" data-decimals="2">4,280.00</span></span>
+    </div>
+    <div class="float float--b" data-par="-0.12">
+      <span class="float__ok"><svg><use href="#i-check"/></svg>Reconciled</span>
+      <span class="float__k">Bank reconciliation</span>
+      <span class="float__line">Status</span>
+      <span class="float__s">Every account, ready to close</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOGOS ============ -->
+<section class="logos">
+  <p class="eyebrow center">Trusted by fast-growing finance teams</p>
+  <div class="marquee">
+    <div class="marquee__track">
+      <!-- set duplicated in JS -->
+      <span class="lg"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 15c2-5 8-5 10 0" fill="none" stroke="currentColor" stroke-width="2"/></svg>Northwind</span>
+      <span class="lg lg--serif">Fieldnote&nbsp;&amp;&nbsp;Co.</span>
+      <span class="lg"><svg viewBox="0 0 24 24"><path d="M4 20L12 4l8 16z" fill="currentColor"/></svg>COPPERLINE</span>
+      <span class="lg lg--thin">bluehaven</span>
+      <span class="lg"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" fill="currentColor"/><rect x="13" y="13" width="7" height="7" fill="currentColor"/></svg>Atlas&nbsp;+&nbsp;Oak</span>
+      <span class="lg lg--serif"><em>Pennyworth</em></span>
+      <span class="lg lg--heavy">KETTLE</span>
+      <span class="lg"><svg viewBox="0 0 24 24"><circle cx="9" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2"/></svg>lumio</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STAT SENTENCE ============ -->
+<section class="stats" id="stats">
+  <div class="rating"><span>4.9 out of 5</span> <svg><use href="#i-star"/></svg> <span class="rating__badge">M</span> <span class="muted">Rated 1st in Close Management by finance leaders</span></div>
+  <h2 class="stats__line" data-words>
+    Medxera connects with <strong>12,000+ banks</strong> across <strong>40 countries</strong> reconciling <strong>$3B+ every month.</strong>
+  </h2>
+  <p class="stats__after" data-words>And that's just the start.</p>
+</section>
+
+<!-- ============ THREE FUNCTIONS ============ -->
+<section class="functions" id="functions">
+  <div class="wrap">
+    <div class="fn-head" data-fnhead>
+      <h2 class="display sec-title fn-title" data-split>One Close Readiness Platform,<br class="fn-br"> three core functions, zero extra headcount.</h2>
+      <p class="sec-sub fn-sub" data-split>Medxera clears both your inbox and your ledger by taking care of everything — continuously, not at month-end.</p>
+    </div>
+
+    <!-- 1 -->
+    <div class="feat" id="f-rec">
+      <div class="sky reveal sky--rec" data-loop="rec">
+        <div class="sky__clouds"></div>
+        <div class="glass toast" data-anim="toast">
+          <span class="toast__ic"><svg class="logo__mark"><use href="#logo-mark"/></svg><span class="toast__badge">3</span></span>
+          <span class="toast__t"><b>Action required</b><small>3 transactions need a receipt before Friday</small></span>
+          <span class="toast__btns"><span class="toast__b">Dismiss</span><span class="toast__b toast__b--on">Review</span></span>
+        </div>
+        <div class="glass matchcard" data-anim="match">
+          <span class="matchcard__tag"><svg><use href="#i-check"/></svg>Auto-matched</span>
+          <div class="matchcard__row matchcard__row--a"><span>Bank · Dec 21</span><span>−$612.00</span></div>
+          <div class="matchcard__link"><span class="mline mline--l"></span><span class="mcheck"><svg><use href="#i-check"/></svg></span><span class="mline mline--r"></span></div>
+          <div class="matchcard__row matchcard__row--b"><span>Ledger · Cloudway</span><span>−$612.00</span></div>
+        </div>
+        <svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5l14 8.2-6.3 1.6-3 6.2z" fill="#14123a" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="feat__txt reveal">
+        <span class="feat__num">01</span>
+        <h3 class="display">Bank reconciliations</h3>
+        <p>Our AI-powered engine matches every bank and card transaction to your ledger every day — chasing missing receipts, suggesting categories and escalating only what truly needs a human.</p>
+        <ul class="ticks"><li><svg><use href="#i-check"/></svg>Daily matching across every account</li><li><svg><use href="#i-check"/></svg>Automatic receipt requests in Slack & email</li><li><svg><use href="#i-check"/></svg>98% auto-match rate after week one</li></ul>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="feat feat--rev" id="f-bills" data-loop="bill">
+      <div class="feat__txt reveal">
+        <span class="feat__num">02</span>
+        <h3 class="display">Vendor bills</h3>
+        <p>Forward any invoice and Medxera captures it, codes it to the right GL account, routes it for approval and schedules payment — so nothing is paid twice and nothing is paid late.</p>
+        <ul class="ticks"><li><svg><use href="#i-check"/></svg>Line-level capture with duplicate detection</li><li><svg><use href="#i-check"/></svg>Approval rules by amount, vendor or team</li><li><svg><use href="#i-check"/></svg>Accruals posted automatically at close</li></ul>
+        <div class="sky sky--sm reveal">
+          <div class="sky__clouds"></div>
+          <div class="glass approve" data-anim="approve">
+            <span class="avatar">MS</span>
+            <span class="approve__txt"><b><span class="ap-t1">Approval routed to Maya S.</span><span class="ap-t2">Approved by Maya S.</span></b><small><span class="ap-s1">Waiting for approval<span class="dots"><i></i><i></i><i></i></span></span><span class="ap-s2">$2,140.75 · Payment scheduled Jan 03</span></small></span>
+            <span class="approve__ok"><svg><use href="#i-check"/></svg></span>
+          </div>
+        </div>
+      </div>
+      <div class="sky sky--tall reveal">
+        <div class="sky__clouds"></div>
+        <div class="glass billform" data-anim="bill">
+          <span class="scanline" aria-hidden="true"></span>
+          <h4><span class="bf-h1">Scanning invoice…</span><span class="bf-h2">Vendor Bill Captured</span></h4>
+          <small class="muted">Received from billing@pacificfreight.co</small>
+          <div class="billform__grid">
+            <label>Vendor<span class="bf-f" data-f="vendor"><i data-v="Pacific Freight Co.">Pacific Freight Co.</i></span></label>
+            <label>Amount<span class="bf-f" data-f="amount">$ <i data-n="2140.75">2,140.75</i></span></label>
+            <label>Due date<span class="bf-f" data-f="date"><i data-v="Jan 05, 2027">Jan 05, 2027</i></span></label>
+            <label>GL account<span class="bf-f" data-f="gl"><i data-v="6120 · Shipping">6120 · Shipping</i><em class="bf-ai">AI</em></span></label>
+          </div>
+          <div class="billform__bar"><span></span></div>
+          <div class="billform__foot">
+            <span class="bf-chk"><span class="st st--warn bf-c1"><span class="spin"></span>Checking duplicates…</span><span class="st st--ok bf-c2">No duplicates found</span></span>
+            <span class="pill-dark pill-dark--sm sendbtn"><span class="sb-a">Send for approval</span><span class="sb-b"><svg><use href="#i-check"/></svg>Sent</span><i class="sb-rip"></i></span>
+          </div>
+        </div>
+        <svg class="cursor cursor--bill" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5l14 8.2-6.3 1.6-3 6.2z" fill="#14123a" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="feat" id="f-spend" data-loop="spend">
+      <div class="sky reveal">
+        <div class="sky__clouds"></div>
+        <div class="glass spend" data-anim="spend">
+          <div class="spend__head"><span><b>Software spend</b><em class="spend__total">$<i data-to="18420">18,420</i> <span class="spend__delta">▲ 32%</span></em></span><span class="muted">Last 6 months</span></div>
+          <div class="spend__plot">
+            <svg class="spend__svg" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="spArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a99bff" stop-opacity=".45"/><stop offset="1" stop-color="#a99bff" stop-opacity="0"/></linearGradient>
+                <linearGradient id="spHotArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a78" stop-opacity=".45"/><stop offset="1" stop-color="#ffc48f" stop-opacity="0"/></linearGradient>
+                <linearGradient id="spLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5ad8"/><stop offset="1" stop-color="#a99bff"/></linearGradient>
+                <linearGradient id="spHot" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffb27a"/><stop offset="1" stop-color="#ff6f61"/></linearGradient>
+              </defs>
+              <g class="sp-grid"><line x1="0" y1="30" x2="300" y2="30"/><line x1="0" y1="65" x2="300" y2="65"/><line x1="0" y1="100" x2="300" y2="100"/></g>
+              <path class="sp-area" d="M25 62.5 C50 62.5 50 55 75 55 C100 55 100 58.75 125 58.75 C150 58.75 150 51.25 175 51.25 C200 51.25 200 52.5 225 52.5 L225 120 L25 120Z" fill="url(#spArea)"/>
+              <path class="sp-harea" d="M225 52.5 C250 52.5 250 17.5 275 17.5 L275 120 L225 120Z" fill="url(#spHotArea)"/>
+              <line class="sp-avg" x1="10" y1="54" x2="290" y2="54"/>
+              <path class="sp-line" pathLength="1" d="M25 62.5 C50 62.5 50 55 75 55 C100 55 100 58.75 125 58.75 C150 58.75 150 51.25 175 51.25 C200 51.25 200 52.5 225 52.5"/>
+              <path class="sp-hot" pathLength="1" d="M225 52.5 C250 52.5 250 17.5 275 17.5"/>
+            </svg>
+            <span class="sp-avglbl">3-mo avg</span>
+            <span class="sp-dot" style="--x:8.33%;--y:52.1%"></span><span class="sp-dot" style="--x:25%;--y:45.8%"></span><span class="sp-dot" style="--x:41.67%;--y:48.96%"></span><span class="sp-dot" style="--x:58.33%;--y:42.7%"></span><span class="sp-dot" style="--x:75%;--y:43.75%"></span>
+            <span class="sp-dot sp-dot--hot" style="--x:91.67%;--y:14.58%"></span>
+            <span class="sp-tip" style="--x:91.67%;--y:14.58%"><b>Dec · $18.4k</b><small>+32% vs avg</small></span>
+          </div>
+          <div class="spend__lbl"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span class="sp-dec">Dec</span></div>
+        </div>
+        <div class="glass alert" data-anim="alert">
+          <span class="alert__dot"></span>
+          <span><b>Unusual spend detected</b><small>Software up 32% vs. 3-mo avg</small></span>
+          <span class="alert__act">Review</span>
+        </div>
+      </div>
+      <div class="feat__txt reveal">
+        <span class="feat__num">03</span>
+        <h3 class="display">Spend monitoring</h3>
+        <p>Every day, Medxera watches spend across cards, vendors and departments, flags anomalies and duplicate subscriptions, and keeps budget owners in the loop — long before the variance report.</p>
+        <ul class="ticks"><li><svg><use href="#i-check"/></svg>Budget vs. actual by department</li><li><svg><use href="#i-check"/></svg>Duplicate & zombie subscription alerts</li><li><svg><use href="#i-check"/></svg>Weekly digest for every budget owner</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS (new) ============ -->
+<section class="how" id="how">
+  <div class="how__glow"></div>
+  <div class="wrap">
+    <div class="how__head">
+      <p class="eyebrow reveal">How it works</p>
+      <h2 class="display sec-title reveal">Live in a week. Close-ready for good.</h2>
+    </div>
+    <div class="hcs">
+      <article class="hc reveal" style="--d:0">
+        <div class="hc__ic"><svg class="hwi hwi--con" viewBox="0 0 120 120" fill="none" stroke="url(#hwg1)"><defs><linearGradient id="hwg1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="120"><stop offset="0" stop-color="#a99bff"/><stop offset=".55" stop-color="#ff8a78"/><stop offset="1" stop-color="#ffc48f"/></linearGradient></defs>
+  <g class="lk"><path d="M60 60 L18 22"/><path d="M60 60 L102 22"/><path d="M60 60 L18 98"/><path d="M60 60 L102 98"/></g>
+  <g class="pl"><path d="M18 22 L60 60"/><path d="M102 22 L60 60"/><path d="M18 98 L60 60"/><path d="M102 98 L60 60"/></g>
+  <circle class="nd" cx="18" cy="22" r="9"/><circle class="nd" cx="102" cy="22" r="9"/><circle class="nd" cx="18" cy="98" r="9"/><circle class="nd" cx="102" cy="98" r="9"/>
+  <circle class="hb" cx="60" cy="60" r="17"/><circle class="hbr" cx="60" cy="60" r="17"/>
+</svg></div>
+        <span class="hc__tag">Day 1</span>
+        <h4>Connect:</h4>
+        <p>Link your banks, cards, payroll and ledger in about ten minutes, read-only.</p>
+      </article>
+      <article class="hc reveal" style="--d:1">
+        <div class="hc__ic"><svg class="hwi hwi--cal" viewBox="0 0 120 120" fill="none" stroke="url(#hwg2)"><defs><linearGradient id="hwg2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="120"><stop offset="0" stop-color="#a99bff"/><stop offset=".55" stop-color="#ff8a78"/><stop offset="1" stop-color="#ffc48f"/></linearGradient></defs>
+  <path d="M26 10 V110"/><path d="M60 10 V110"/><path d="M94 10 V110"/>
+  <rect class="kn k1" x="14" y="66" width="24" height="16" rx="8"/>
+  <rect class="kn k2" x="48" y="30" width="24" height="16" rx="8"/>
+  <rect class="kn k3" x="82" y="54" width="24" height="16" rx="8"/>
+</svg></div>
+        <span class="hc__tag">Days 2–5</span>
+        <h4>Calibrate:</h4>
+        <p>Your Medxera accountant learns your accounts, rules and approval policies.</p>
+      </article>
+      <article class="hc reveal" style="--d:2">
+        <div class="hc__ic"><svg class="hwi hwi--clo" viewBox="0 0 120 120" fill="none" stroke="url(#hwg3)"><defs><linearGradient id="hwg3" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="120"><stop offset="0" stop-color="#a99bff"/><stop offset=".55" stop-color="#ff8a78"/><stop offset="1" stop-color="#ffc48f"/></linearGradient></defs>
+  <circle class="cc" cx="60" cy="60" r="42"/>
+  <path class="ckm" d="M40 61 L54 75 L81 47"/>
+  <g class="ry"><path d="M60 4 V12"/><path d="M60 108 V116"/><path d="M4 60 H12"/><path d="M108 60 H116"/><path d="M20 20 L26 26"/><path d="M100 100 L94 94"/><path d="M100 20 L94 26"/><path d="M20 100 L26 94"/></g>
+</svg></div>
+        <span class="hc__tag">Every day after</span>
+        <h4>Close:</h4>
+        <p>Everything stays reconciled daily. Month-end becomes a review, not a sprint.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS (dark) ============ -->
+<section class="dark" id="stories">
+  <div class="wrap">
+    <h2 class="display dark__title reveal">Taking care of the books.</h2>
+    <div class="carousel" id="carousel">
+      <div class="carousel__viewport">
+        <div class="carousel__track">
+          <article class="tcard">
+            <div class="tcard__l">
+              <span class="tag"><i></i>E-commerce</span>
+              <span class="tcard__co">Northwind</span>
+              <blockquote>“Medxera turned our close from a nine-day scramble into a two-day review.”</blockquote>
+              <cite>Priya Natarajan, VP Finance, Northwind Goods</cite>
+            </div>
+            <div class="tcard__r">
+              <div class="portrait" style="--a:#ffc48f;--b:#ff8a78;--pbg:#eec4ae"><img src="assets/portrait-pn.jpg" alt="Priya Natarajan" width="340" height="340" loading="lazy" decoding="async"></div>
+              <div class="tcard__stat"><b>9 → 2 days</b><small>Monthly close time</small></div>
+            </div>
+          </article>
+          <article class="tcard">
+            <div class="tcard__l">
+              <span class="tag"><i></i>SaaS</span>
+              <span class="tcard__co tcard__co--serif">Fieldnote &amp; Co.</span>
+              <blockquote>“Reconciliations used to eat my whole first week. Now I spend it on forecasting.”</blockquote>
+              <cite>Daniel Okafor, Controller, Fieldnote &amp; Co.</cite>
+            </div>
+            <div class="tcard__r">
+              <div class="portrait" style="--a:#a99bff;--b:#7fb2ff;--pbg:#cfc4dc"><img src="assets/portrait-do.jpg" alt="Daniel Okafor" width="340" height="340" loading="lazy" decoding="async"></div>
+              <div class="tcard__stat"><b>31 hrs/month</b><small>Time saved for controllers</small></div>
+            </div>
+          </article>
+          <article class="tcard">
+            <div class="tcard__l">
+              <span class="tag"><i></i>Hospitality</span>
+              <span class="tcard__co tcard__co--heavy">KETTLE</span>
+              <blockquote>“Fourteen locations, one close. Medxera caught duplicate bills we'd never have found.”</blockquote>
+              <cite>Marisol Reyes, CFO, Kettle Restaurant Group</cite>
+            </div>
+            <div class="tcard__r">
+              <div class="portrait" style="--a:#ffd6a0;--b:#f59ab5;--pbg:#f0c9ca"><img src="assets/portrait-mr.jpg" alt="Marisol Reyes" width="340" height="340" loading="lazy" decoding="async"></div>
+              <div class="tcard__stat"><b>$48,000</b><small>Recovered in duplicate bills</small></div>
+            </div>
+          </article>
+          <article class="tcard">
+            <div class="tcard__l">
+              <span class="tag"><i></i>Nonprofit</span>
+              <span class="tcard__co tcard__co--thin">bluehaven</span>
+              <blockquote>“Our auditors asked what changed. The answer was simply: Medxera.”</blockquote>
+              <cite>Theo Lindqvist, Director of Finance, Bluehaven Trust</cite>
+            </div>
+            <div class="tcard__r">
+              <div class="portrait" style="--a:#b8e3d4;--b:#a99bff;--pbg:#c0dbcc"><img src="assets/portrait-tl.jpg?v=2" alt="Theo Lindqvist" width="400" height="400" loading="lazy" decoding="async"></div>
+              <div class="tcard__stat"><b>10/10</b><small>Customer service rating</small></div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="carousel__ui">
+        <div class="carousel__dots"></div>
+        <div class="carousel__btns">
+          <button class="cbtn" data-dir="-1" aria-label="Previous"><svg style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button>
+          <button class="cbtn" data-dir="1" aria-label="Next"><svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STICKY SCROLLYTELLING ============ -->
+<section class="flow" id="flow">
+  <div class="flow__sticky">
+    <div class="flow__sky"></div>
+    <div class="flow__inner">
+      <div class="flow__lines">
+        <p class="fl"><span>Accounting workflows</span> <span class="fl__ic fl__ic--1"><svg><use href="#i-cursor"/></svg></span> <span>that just flow.</span></p>
+        <p class="fl"><span>Intuitive tech</span> <span class="fl__ic fl__ic--2"><svg><use href="#i-people"/></svg></span> <span>human experts.</span></p>
+        <p class="fl"><span>Faster</span> <span class="fl__ic fl__ic--3"><svg><use href="#i-timer"/></svg></span> <span>cleaner closes.</span></p>
+      </div>
+      <div class="flow__app" id="flowApp">
+        <div class="app app--flow">
+          <aside class="app__side">
+            <div class="app__brand"><svg class="logo__mark"><use href="#logo-mark"/></svg><span>MEDXERA</span></div>
+            <ul class="app__nav">
+              <li><svg><use href="#i-home"/></svg>Overview</li>
+              <li><svg><use href="#i-bank"/></svg>Transactions</li>
+              <li><svg><use href="#i-doc"/></svg>Bills</li>
+              <li><svg><use href="#i-pulse"/></svg>Spend</li>
+              <li class="on"><svg><use href="#i-list"/></svg>Close</li>
+              <li><svg><use href="#i-plug"/></svg>Integrations</li>
+            </ul>
+            <ul class="app__nav app__nav--bot">
+              <li><svg><use href="#i-gear"/></svg>Settings</li>
+              <li><svg><use href="#i-out"/></svg>Log out</li>
+            </ul>
+          </aside>
+          <div class="app__main">
+            <div class="app__head"><h3>December Close</h3><span class="chip chip--ok"><span class="dotlive"></span>On track</span></div>
+            <div class="close__prog"><span>Overall progress</span><b id="closePct">0%</b></div>
+            <div class="close__bar"><span id="closeBar"></span></div>
+            <ul class="checklist">
+              <li data-step="0"><span class="cb"><svg><use href="#i-check"/></svg></span>Bank reconciliations <em>6 accounts</em><span class="owner">AI</span></li>
+              <li data-step="1"><span class="cb"><svg><use href="#i-check"/></svg></span>Card reconciliations <em>3 cards</em><span class="owner">AI</span></li>
+              <li data-step="2"><span class="cb"><svg><use href="#i-check"/></svg></span>AP accruals posted <em>42 bills</em><span class="owner">JR</span></li>
+              <li data-step="3"><span class="cb"><svg><use href="#i-check"/></svg></span>Payroll journal entries <em>2 runs</em><span class="owner">AI</span></li>
+              <li data-step="4"><span class="cb"><svg><use href="#i-check"/></svg></span>Revenue reconciliation <em>Stripe → GL</em><span class="owner">MS</span></li>
+              <li data-step="5"><span class="cb"><svg><use href="#i-check"/></svg></span>Flux review &amp; sign-off <em>Controller</em><span class="owner">DO</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTEGRATIONS (new) ============ -->
+<section class="integr" id="integrations">
+  <div class="wrap">
+    <div class="ig">
+      <div class="ig__head">
+        <span class="ig__pill reveal"><svg><use href="#i-star"/></svg>Integrations</span>
+        <h2 class="display sec-title center reveal">Plugs into the stack you already run.</h2>
+        <p class="sec-sub reveal">1,200+ banks, cards, ledgers, payroll and billing tools connect read-only. No migration, no rip-and-replace.</p>
+        <a href="#demo" class="btn btn--dark reveal ig__btn" data-open-demo>See all integrations</a>
+      </div>
+      <div class="ig__stage" aria-hidden="true">
+        <svg class="ig__svg" viewBox="0 0 1100 360" preserveAspectRatio="none">
+          <defs><linearGradient id="igG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a99bff"/><stop offset=".6" stop-color="#ff8a78"/><stop offset="1" stop-color="#ffc48f"/></linearGradient></defs>
+          <path class="ig-line" d="M70 170 C 70 300, 292.0 300, 514 300" pathLength="1" style="--i:0"/><path class="ig-pkt" d="M70 170 C 70 300, 292.0 300, 514 300" pathLength="1" style="--i:0"/><path class="ig-line" d="M150 285 C 150 300, 332.0 300, 514 300" pathLength="1" style="--i:1"/><path class="ig-pkt" d="M150 285 C 150 300, 332.0 300, 514 300" pathLength="1" style="--i:1"/><path class="ig-line" d="M205 95 C 205 300, 359.5 300, 514 300" pathLength="1" style="--i:2"/><path class="ig-pkt" d="M205 95 C 205 300, 359.5 300, 514 300" pathLength="1" style="--i:2"/><path class="ig-line" d="M300 215 C 300 300, 407.0 300, 514 300" pathLength="1" style="--i:3"/><path class="ig-pkt" d="M300 215 C 300 300, 407.0 300, 514 300" pathLength="1" style="--i:3"/><path class="ig-line" d="M400 140 C 400 300, 457.0 300, 514 300" pathLength="1" style="--i:4"/><path class="ig-pkt" d="M400 140 C 400 300, 457.0 300, 514 300" pathLength="1" style="--i:4"/><path class="ig-line" d="M700 140 C 700 300, 643.0 300, 586 300" pathLength="1" style="--i:5"/><path class="ig-pkt" d="M700 140 C 700 300, 643.0 300, 586 300" pathLength="1" style="--i:5"/><path class="ig-line" d="M800 215 C 800 300, 693.0 300, 586 300" pathLength="1" style="--i:6"/><path class="ig-pkt" d="M800 215 C 800 300, 693.0 300, 586 300" pathLength="1" style="--i:6"/><path class="ig-line" d="M895 95 C 895 300, 740.5 300, 586 300" pathLength="1" style="--i:7"/><path class="ig-pkt" d="M895 95 C 895 300, 740.5 300, 586 300" pathLength="1" style="--i:7"/><path class="ig-line" d="M950 285 C 950 300, 768.0 300, 586 300" pathLength="1" style="--i:8"/><path class="ig-pkt" d="M950 285 C 950 300, 768.0 300, 586 300" pathLength="1" style="--i:8"/><path class="ig-line" d="M1030 170 C 1030 300, 808.0 300, 586 300" pathLength="1" style="--i:9"/><path class="ig-pkt" d="M1030 170 C 1030 300, 808.0 300, 586 300" pathLength="1" style="--i:9"/>
+        </svg>
+        <span class="ig-ic" style="--i:0;--c:#a99bff;left:6.36%;top:47.22%" title="Banks"><svg><use href="#i-bank"/></svg><em>Banks</em></span>
+        <span class="ig-ic" style="--i:1;--c:#ff8a78;left:13.64%;top:79.17%" title="Payroll"><svg><use href="#i-people"/></svg><em>Payroll</em></span>
+        <span class="ig-ic" style="--i:2;--c:#6f7ff0;left:18.64%;top:26.39%" title="Ledgers"><svg><use href="#i-book"/></svg><em>Ledgers</em></span>
+        <span class="ig-ic" style="--i:3;--c:#ffb15e;left:27.27%;top:59.72%" title="Billing"><svg><use href="#i-doc"/></svg><em>Billing</em></span>
+        <span class="ig-ic" style="--i:4;--c:#d66d9b;left:36.36%;top:38.89%" title="Reporting"><svg><use href="#i-chart"/></svg><em>Reporting</em></span>
+        <span class="ig-ic" style="--i:5;--c:#e2574a;left:63.64%;top:38.89%" title="Cards"><svg><use href="#i-pulse"/></svg><em>Cards</em></span>
+        <span class="ig-ic" style="--i:6;--c:#3fae86;left:72.73%;top:59.72%" title="Commerce"><svg><use href="#i-globe"/></svg><em>Commerce</em></span>
+        <span class="ig-ic" style="--i:7;--c:#8fa0ff;left:81.36%;top:26.39%" title="APIs"><svg><use href="#i-plug"/></svg><em>APIs</em></span>
+        <span class="ig-ic" style="--i:8;--c:#c96ad8;left:86.36%;top:79.17%" title="SSO"><svg><use href="#i-lock"/></svg><em>SSO</em></span>
+        <span class="ig-ic" style="--i:9;--c:#ff9c85;left:93.64%;top:47.22%" title="ERP"><svg><use href="#i-gear"/></svg><em>ERP</em></span>
+        <span class="ig-core" style="left:50.00%;top:83.33%"><span class="ig-core__pulse"></span><span class="ig-core__pulse ig-core__pulse--2"></span><span class="ig-core__tile"><svg class="logo__mark"><use href="#logo-mark"/></svg></span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECURITY ============ -->
+
+<!-- ============ PRICING (new) ============ -->
+
+<!-- ============ RESOURCES ============ -->
+<section class="resources" id="resources">
+  <div class="wrap">
+    <div class="res__head">
+      <div>
+        <p class="eyebrow reveal">Resources</p>
+        <h2 class="display sec-title reveal">Notes from the close.</h2>
+      </div>
+    </div>
+    <div class="rslide">
+    <div class="rgrid" id="rgrid">
+      <a href="#resources" class="rcard reveal" data-f="guide" style="--d:0">
+        <div class="rcard__cv cv--g1"><span class="rcard__type">Guide</span><span class="cvb cvb1"></span><span class="cvb cvb2"></span><div class="gl gl--ring"><svg viewBox="0 0 64 64"><defs><linearGradient id="rgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a99bff"/><stop offset=".6" stop-color="#ff8a78"/><stop offset="1" stop-color="#ffc48f"/></linearGradient></defs><circle class="trk" cx="32" cy="32" r="26"/><circle class="prg" cx="32" cy="32" r="26"/></svg><div class="gl-t"><small>Close progress</small><b>Day 1</b><em class="chip">&#10003; Ready</em></div></div></div>
+        <div class="rcard__meta"><span>Guide</span><span>·</span><span>8 min read</span></div>
+        <h4><span class="hl-u">The Month-End Myth: Why Closing Faster Starts on Day One</span></h4>
+        <span class="rcard__go">Read <svg><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#resources" class="rcard reveal" data-f="story" style="--d:1">
+        <div class="rcard__cv cv--g2"><span class="rcard__type">Customer story</span><span class="cvb cvb1"></span><span class="cvb cvb2"></span><div class="gl gl--cmp"><div class="cmp"><span>Before</span><i class="cb a"></i><b>9 days</b></div><div class="cmp"><span>After</span><i class="cb b"></i><b>2 days</b></div><em class="chip chip--c">&minus;78%</em></div></div>
+        <div class="rcard__meta"><span>Customer story</span><span>·</span><span>5 min read</span></div>
+        <h4><span class="hl-u">How Northwind Cut Its Close from Nine Days to Two</span></h4>
+        <span class="rcard__go">Read <svg><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#resources" class="rcard reveal" data-f="notes" style="--d:2">
+        <div class="rcard__cv cv--g3"><span class="rcard__type">Field Notes</span><span class="cvb cvb1"></span><span class="cvb cvb2"></span><div class="gl gl--list"><span class="scan"></span><div class="lr" style="--k:0"><i class="lr-d"></i><span class="lr-l"></span><span class="lr-a">$1,240</span><span class="ck">&#10003;</span></div><div class="lr" style="--k:1"><i class="lr-d"></i><span class="lr-l"></span><span class="lr-a">$860</span><span class="ck">&#10003;</span></div><div class="lr" style="--k:2"><i class="lr-d"></i><span class="lr-l"></span><span class="lr-a">$3,415</span><span class="ck">&#10003;</span></div></div></div>
+        <div class="rcard__meta"><span>Field Notes</span><span>·</span><span>4 min read</span></div>
+        <h4><span class="hl-u">Three Reconciliation Habits of Controllers Who Never Crunch</span></h4>
+        <span class="rcard__go">Read <svg><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#resources" class="rcard reveal" data-f="guide" style="--d:0">
+        <div class="rcard__cv cv--g4"><span class="rcard__type">Guide</span><span class="cvb cvb1"></span><span class="cvb cvb2"></span><div class="gl gl--bill"><div class="bh"><i></i><b>$2,140.75</b></div><span class="ln"></span><span class="ln s"></span><div class="avs"><i></i><i></i><i></i></div><span class="stamp">Approved</span></div></div>
+        <div class="rcard__meta"><span>Guide</span><span>·</span><span>12 min read</span></div>
+        <h4><span class="hl-u">The Controller’s Playbook for Vendor Bill Approvals</span></h4>
+        <span class="rcard__go">Read <svg><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#resources" class="rcard reveal" data-f="story" style="--d:1">
+        <div class="rcard__cv cv--g5"><span class="rcard__type">Customer story</span><span class="cvb cvb1"></span><span class="cvb cvb2"></span><div class="dup"><div class="gl dc a"><span class="ln"></span><span class="ln s"></span><b>$4,820</b></div><div class="gl dc b"><span class="ln"></span><span class="ln s"></span><b>$4,820</b></div><em class="chip chip--c dchip">Duplicate caught</em></div></div>
+        <div class="rcard__meta"><span>Customer story</span><span>·</span><span>6 min read</span></div>
+        <h4><span class="hl-u">Atlas Freight Recovered $48k in Duplicate Bills</span></h4>
+        <span class="rcard__go">Read <svg><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#resources" class="rcard reveal" data-f="notes" style="--d:2">
+        <div class="rcard__cv cv--g6"><span class="rcard__type">Field Notes</span><span class="cvb cvb1"></span><span class="cvb cvb2"></span><div class="gl gl--chart"><div class="gc-h"><small>Software spend</small><em class="chip chip--c">+32%</em></div><svg viewBox="0 0 160 60" preserveAspectRatio="none"><defs><linearGradient id="gcA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a99bff" stop-opacity=".45"/><stop offset="1" stop-color="#a99bff" stop-opacity="0"/></linearGradient><linearGradient id="gcL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a99bff"/><stop offset=".7" stop-color="#d66d9b"/><stop offset="1" stop-color="#ff8a78"/></linearGradient></defs><path class="ga" d="M0 48 C 20 46, 32 38, 50 40 S 85 34, 105 36 S 140 14, 160 6 L160 60 L0 60Z"/><path class="gl-l" d="M0 48 C 20 46, 32 38, 50 40 S 85 34, 105 36 S 140 14, 160 6"/></svg><span class="gdot"></span></div></div>
+        <div class="rcard__meta"><span>Field Notes</span><span>·</span><span>3 min read</span></div>
+        <h4><span class="hl-u">Why Software Spend Creeps, and How to Catch It Early</span></h4>
+        <span class="rcard__go">Read <svg><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+    </div>
+    <div class="rctl">
+      <div class="rbar"><span id="rbar"></span></div>
+      <div class="rarrows">
+        <button class="rarr" id="rprev" aria-label="Previous"><svg><use href="#i-arrow"/></svg></button>
+        <button class="rarr" id="rnext" aria-label="Next"><svg><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ (new) ============ -->
+<section class="faq" id="faq">
+  <div class="wrap faq__grid">
+    <div class="reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="display sec-title">Questions, answered.</h2>
+      <p class="sec-sub left">Can't find what you're looking for? <a href="#demo" data-open-demo class="ul">Talk to our team.</a></p>
+    </div>
+    <div class="acc">
+      <div class="acc__item reveal"><button class="acc__q">Do I need to switch accounting software?<span><svg><use href="#i-plus"/></svg></span></button><div class="acc__a"><p>No. Medxera sits on top of the ledger you already use and writes reconciled entries back to it. Your chart of accounts, reports and auditors stay exactly where they are.</p></div></div>
+      <div class="acc__item reveal"><button class="acc__q">Can Medxera move money from my accounts?<span><svg><use href="#i-plus"/></svg></span></button><div class="acc__a"><p>Never. Bank and card connections are strictly read-only. Bill payments are only scheduled through your existing payment tool and always require a human approval.</p></div></div>
+      <div class="acc__item reveal"><button class="acc__q">Who is my dedicated accountant?<span><svg><use href="#i-plus"/></svg></span></button><div class="acc__a"><p>Every Growth and Scale customer is paired with a credentialed accountant on our team who reviews exceptions, answers questions in Slack and joins your close review.</p></div></div>
+      <div class="acc__item reveal"><button class="acc__q">How long does onboarding take?<span><svg><use href="#i-plus"/></svg></span></button><div class="acc__a"><p>Most teams are connected on day one and fully calibrated within a week. We backfill up to 24 months of history so your first close on Medxera is already clean.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA + FOOTER ============ -->
+<section class="cta" id="cta">
+  <div class="cta__sky"></div>
+  <div class="cta__copy">
+    <h2 class="display cta__title reveal">Start every month <br>already closed.</h2>
+    <p class="reveal">Save time, increase cash certainty, and make better decisions. All with Medxera.</p>
+    <div class="reveal"><a href="#demo" class="btn btn--light btn--lg" data-open-demo>See a demo</a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" id="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <a href="#top" class="logo logo--light"><svg class="logo__mark"><use href="#logo-mark"/></svg><span class="logo__word">MEDXERA</span></a>
+      <div class="foot__soc">
+        <a href="#top" aria-label="X"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2"/></svg></a>
+        <a href="#top" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6 10v8M6 6v.5M10 18v-8M10 13a3 3 0 0 1 6 0v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+      </div>
+    </div>
+    <div><h5>Platform</h5><a href="#functions">Bank Reconciliation</a><a href="#functions">Vendor Bills</a><a href="#functions">Spend Monitoring</a><a href="#flow">Close Checklist</a></div>
+    <div><h5>Company</h5><a href="#how">About</a><a href="#stories">Customer Stories</a><a href="#resources">Resources</a><a href="#resources">Field Notes</a><a href="#faq">Careers</a></div>
+    <div><h5>Get in touch</h5><a href="#demo" data-open-demo>Contact Sales</a><a href="#faq">Contact Support</a><span>Austin, TX 78701</span></div>
+  </div>
+  <div class="wrap foot__bot">
+    <span>©2026 Medxera. All rights reserved.</span>
+    <span class="foot__legal"><a href="#top">Privacy Policy</a><a href="#top">Terms of Use</a></span>
+  </div>
+</footer>
+
+<!-- ============ DEMO MODAL ============ -->
+<div class="modal" id="demo" aria-hidden="true">
+  <div class="modal__bg" data-close></div>
+  <div class="modal__card" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+    <button class="modal__x" data-close aria-label="Close"><svg><use href="#i-x"/></svg></button>
+    <div class="modal__glow"></div>
+    <form class="demo" id="demoForm">
+      <h3 class="display" id="demoTitle">See Medxera in action</h3>
+      <p class="muted">A 25-minute walkthrough tailored to your stack. No slides, just your workflows.</p>
+      <label>Full name<input id="dName" required name="name" autocomplete="name"></label>
+      <label>Work email<input id="dEmail" required type="email" name="email" autocomplete="email"></label>
+      <label>Company size
+        <select id="dSize" name="size"><option>1–20</option><option>21–100</option><option>101–500</option><option>500+</option></select>
+      </label>
+      <button class="btn btn--dark btn--lg" type="submit">Book my demo</button>
+    </form>
+    <div class="demo__done">
+      <span class="demo__check"><svg><use href="#i-check"/></svg></span>
+      <h3 class="display">You're on the calendar.</h3>
+      <p class="muted">We'll email you a few times that work. Talk soon.</p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
