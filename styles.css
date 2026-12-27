@@ -936,3 +936,7 @@ html.is-loading,html.is-loading body{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.hwi *{animation:none !important;stroke-dashoffset:0 !important;opacity:1 !important}}
 
 @media (prefers-reduced-motion:reduce){}
+
+.foot__grid>.foot__brand>a.logo{display:inline-flex;align-items:center;gap:14px;margin-bottom:0}
+.foot__soc a{color:#fff}
+.foot__soc svg{fill:currentColor}
